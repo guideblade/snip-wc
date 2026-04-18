@@ -1,0 +1,3620 @@
+{
+	"properties": [
+		{
+			"name": "accent-color",
+			"pose": {
+				"key": "AC"
+			},
+			"family": "accent-color"
+		},
+		{
+			"name": "align-content",
+			"pose": {
+				"key": "AC"
+			},
+			"family": "align-*"
+		},
+		{
+			"name": "align-items",
+			"pose": {
+				"key": "AI"
+			},
+			"family": "align-*"
+		},
+		{
+			"name": "align-self",
+			"pose": {
+				"key": "AS"
+			},
+			"family": "align-*"
+		},
+		{
+			"name": "alignment-baseline",
+			"pose": {
+				"key": "AB"
+			},
+			"family": "alignment-baseline"
+		},
+		{
+			"name": "all",
+			"pose": {
+				"key": "A"
+			},
+			"family": "all"
+		},
+		{
+			"name": "anchor-name",
+			"pose": {
+				"key": "AN"
+			},
+			"family": "anchor-name"
+		},
+		{
+			"name": "anchor-scope",
+			"pose": {
+				"key": "AS"
+			},
+			"family": "anchor-scope"
+		},
+		{
+			"name": "animation",
+			"pose": {
+				"key": "A"
+			},
+			"family": "animation-*"
+		},
+		{
+			"name": "animation-composition",
+			"pose": {
+				"key": "AC"
+			},
+			"family": "animation-*"
+		},
+		{
+			"name": "animation-delay",
+			"pose": {
+				"key": "AD"
+			},
+			"family": "animation-*"
+		},
+		{
+			"name": "animation-direction",
+			"pose": {
+				"key": "AD"
+			},
+			"family": "animation-*"
+		},
+		{
+			"name": "animation-duration",
+			"pose": {
+				"key": "AD"
+			},
+			"family": "animation-*"
+		},
+		{
+			"name": "animation-fill-mode",
+			"pose": {
+				"key": "AFM"
+			},
+			"family": "animation-*"
+		},
+		{
+			"name": "animation-iteration-count",
+			"pose": {
+				"key": "AIC"
+			},
+			"family": "animation-*"
+		},
+		{
+			"name": "animation-name",
+			"pose": {
+				"key": "AN"
+			},
+			"family": "animation-*"
+		},
+		{
+			"name": "animation-play-state",
+			"pose": {
+				"key": "APS"
+			},
+			"family": "animation-*"
+		},
+		{
+			"name": "animation-range",
+			"pose": {
+				"key": "AR"
+			},
+			"family": "animation-*"
+		},
+		{
+			"name": "animation-range-end",
+			"pose": {
+				"key": "ARE"
+			},
+			"family": "animation-*"
+		},
+		{
+			"name": "animation-range-start",
+			"pose": {
+				"key": "ARS"
+			},
+			"family": "animation-*"
+		},
+		{
+			"name": "animation-timeline",
+			"pose": {
+				"key": "AT"
+			},
+			"family": "animation-*"
+		},
+		{
+			"name": "animation-timing-function",
+			"pose": {
+				"key": "ATF"
+			},
+			"family": "animation-*"
+		},
+		{
+			"name": "appearance",
+			"pose": {
+				"key": "A"
+			},
+			"family": "appearance"
+		},
+		{
+			"name": "aspect-ratio",
+			"pose": {
+				"key": "AR"
+			},
+			"family": "aspect-ratio"
+		},
+		{
+			"name": "backdrop-filter",
+			"pose": {
+				"key": "BF"
+			},
+			"family": "backdrop-filter"
+		},
+		{
+			"name": "backface-visibility",
+			"pose": {
+				"key": "BV"
+			},
+			"family": "backface-visibility"
+		},
+		{
+			"name": "background",
+			"pose": {
+				"key": "B"
+			},
+			"family": "background-*"
+		},
+		{
+			"name": "background-attachment",
+			"pose": {
+				"key": "BA"
+			},
+			"family": "background-*"
+		},
+		{
+			"name": "background-blend-mode",
+			"pose": {
+				"key": "BBM"
+			},
+			"family": "background-*"
+		},
+		{
+			"name": "background-clip",
+			"pose": {
+				"key": "BC"
+			},
+			"family": "background-*"
+		},
+		{
+			"name": "background-color",
+			"pose": {
+				"key": "BC"
+			},
+			"family": "background-*"
+		},
+		{
+			"name": "background-image",
+			"pose": {
+				"key": "BI"
+			},
+			"family": "background-*"
+		},
+		{
+			"name": "background-origin",
+			"pose": {
+				"key": "BO"
+			},
+			"family": "background-*"
+		},
+		{
+			"name": "background-position",
+			"pose": {
+				"key": "BP"
+			},
+			"family": "background-*"
+		},
+		{
+			"name": "background-position-x",
+			"pose": {
+				"key": "BPX"
+			},
+			"family": "background-*"
+		},
+		{
+			"name": "background-position-y",
+			"pose": {
+				"key": "BPY"
+			},
+			"family": "background-*"
+		},
+		{
+			"name": "background-repeat",
+			"pose": {
+				"key": "BR"
+			},
+			"family": "background-*"
+		},
+		{
+			"name": "background-repeat-x",
+			"pose": {
+				"key": "BRX"
+			},
+			"family": "background-*"
+		},
+		{
+			"name": "background-repeat-y",
+			"pose": {
+				"key": "BRY"
+			},
+			"family": "background-*"
+		},
+		{
+			"name": "background-size",
+			"pose": {
+				"key": "BS"
+			},
+			"family": "background-*"
+		},
+		{
+			"name": "baseline-shift",
+			"pose": {
+				"key": "BS"
+			},
+			"family": "baseline-shift"
+		},
+		{
+			"name": "baseline-source",
+			"pose": {
+				"key": "BS"
+			},
+			"family": "baseline-source"
+		},
+		{
+			"name": "block-size",
+			"pose": {
+				"key": "BS"
+			},
+			"family": "block-size"
+		},
+		{
+			"name": "border",
+			"pose": {
+				"key": "B"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-block",
+			"pose": {
+				"key": "B",
+				"qualifier": "block"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-block-color",
+			"pose": {
+				"key": "BBC"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-block-end",
+			"pose": {
+				"key": "B",
+				"qualifier": "block-end"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-block-end-color",
+			"pose": {
+				"key": "BBEC"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-block-end-style",
+			"pose": {
+				"key": "BBES"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-block-end-width",
+			"pose": {
+				"key": "BBEW"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-block-start",
+			"pose": {
+				"key": "B",
+				"qualifier": "block-start"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-block-start-color",
+			"pose": {
+				"key": "BBSC"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-block-start-style",
+			"pose": {
+				"key": "BBSS"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-block-start-width",
+			"pose": {
+				"key": "BBSW"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-block-style",
+			"pose": {
+				"key": "BBS"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-block-width",
+			"pose": {
+				"key": "BBW"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-bottom",
+			"pose": {
+				"key": "B",
+				"qualifier": "bottom"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-bottom-color",
+			"pose": {
+				"key": "BBC"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-bottom-left-radius",
+			"pose": {
+				"key": "BBLR"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-bottom-right-radius",
+			"pose": {
+				"key": "BBRR"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-bottom-style",
+			"pose": {
+				"key": "BBS"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-bottom-width",
+			"pose": {
+				"key": "BBW"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-collapse",
+			"pose": {
+				"key": "BC"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-color",
+			"pose": {
+				"key": "BC"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-end-end-radius",
+			"pose": {
+				"key": "BEER"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-end-start-radius",
+			"pose": {
+				"key": "BESR"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-image",
+			"pose": {
+				"key": "BI"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-image-outset",
+			"pose": {
+				"key": "BIO"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-image-repeat",
+			"pose": {
+				"key": "BIR"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-image-slice",
+			"pose": {
+				"key": "BIS"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-image-source",
+			"pose": {
+				"key": "BIS"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-image-width",
+			"pose": {
+				"key": "BIW"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-inline",
+			"pose": {
+				"key": "B",
+				"qualifier": "inline"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-inline-color",
+			"pose": {
+				"key": "BIC"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-inline-end",
+			"pose": {
+				"key": "B",
+				"qualifier": "inline-end"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-inline-end-color",
+			"pose": {
+				"key": "BIEC"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-inline-end-style",
+			"pose": {
+				"key": "BIES"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-inline-end-width",
+			"pose": {
+				"key": "BIEW"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-inline-start",
+			"pose": {
+				"key": "B",
+				"qualifier": "inline-start"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-inline-start-color",
+			"pose": {
+				"key": "BISC"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-inline-start-style",
+			"pose": {
+				"key": "BISS"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-inline-start-width",
+			"pose": {
+				"key": "BISW"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-inline-style",
+			"pose": {
+				"key": "BIS"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-inline-width",
+			"pose": {
+				"key": "BIW"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-left",
+			"pose": {
+				"key": "B",
+				"qualifier": "left"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-left-color",
+			"pose": {
+				"key": "BLC"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-left-style",
+			"pose": {
+				"key": "BLS"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-left-width",
+			"pose": {
+				"key": "BLW"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-radius",
+			"pose": {
+				"key": "BR"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-right",
+			"pose": {
+				"key": "B",
+				"qualifier": "right"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-right-color",
+			"pose": {
+				"key": "BRC"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-right-style",
+			"pose": {
+				"key": "BRS"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-right-width",
+			"pose": {
+				"key": "BRW"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-spacing",
+			"pose": {
+				"key": "BS"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-start-end-radius",
+			"pose": {
+				"key": "BSER"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-start-start-radius",
+			"pose": {
+				"key": "BSSR"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-style",
+			"pose": {
+				"key": "BS"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-top",
+			"pose": {
+				"key": "B",
+				"qualifier": "top"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-top-color",
+			"pose": {
+				"key": "BTC"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-top-left-radius",
+			"pose": {
+				"key": "BTLR"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-top-right-radius",
+			"pose": {
+				"key": "BTRR"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-top-style",
+			"pose": {
+				"key": "BTS"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-top-width",
+			"pose": {
+				"key": "BTW"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "border-width",
+			"pose": {
+				"key": "BW"
+			},
+			"family": "border-*"
+		},
+		{
+			"name": "bottom",
+			"pose": {
+				"key": "B"
+			},
+			"family": "bottom"
+		},
+		{
+			"name": "box-align",
+			"pose": {
+				"key": "BA"
+			},
+			"family": "box-*"
+		},
+		{
+			"name": "box-decoration-break",
+			"pose": {
+				"key": "BDB"
+			},
+			"family": "box-*"
+		},
+		{
+			"name": "box-direction",
+			"pose": {
+				"key": "BD"
+			},
+			"family": "box-*"
+		},
+		{
+			"name": "box-flex",
+			"pose": {
+				"key": "BF"
+			},
+			"family": "box-*"
+		},
+		{
+			"name": "box-flex-group",
+			"pose": {
+				"key": "BFG"
+			},
+			"family": "box-*"
+		},
+		{
+			"name": "box-lines",
+			"pose": {
+				"key": "BL"
+			},
+			"family": "box-*"
+		},
+		{
+			"name": "box-ordinal-group",
+			"pose": {
+				"key": "BOG"
+			},
+			"family": "box-*"
+		},
+		{
+			"name": "box-orient",
+			"pose": {
+				"key": "BO"
+			},
+			"family": "box-*"
+		},
+		{
+			"name": "box-pack",
+			"pose": {
+				"key": "BP"
+			},
+			"family": "box-*"
+		},
+		{
+			"name": "box-shadow",
+			"pose": {
+				"key": "BS"
+			},
+			"family": "box-*"
+		},
+		{
+			"name": "box-sizing",
+			"pose": {
+				"key": "BS"
+			},
+			"family": "box-*"
+		},
+		{
+			"name": "break-after",
+			"pose": {
+				"key": "BA"
+			},
+			"family": "break-*"
+		},
+		{
+			"name": "break-before",
+			"pose": {
+				"key": "BB"
+			},
+			"family": "break-*"
+		},
+		{
+			"name": "break-inside",
+			"pose": {
+				"key": "BI"
+			},
+			"family": "break-*"
+		},
+		{
+			"name": "caption-side",
+			"pose": {
+				"key": "CS"
+			},
+			"family": "caption-side"
+		},
+		{
+			"name": "caret",
+			"pose": {
+				"key": "C"
+			},
+			"family": "caret-*"
+		},
+		{
+			"name": "caret-animation",
+			"pose": {
+				"key": "CA"
+			},
+			"family": "caret-*"
+		},
+		{
+			"name": "caret-color",
+			"pose": {
+				"key": "CC"
+			},
+			"family": "caret-*"
+		},
+		{
+			"name": "caret-shape",
+			"pose": {
+				"key": "CS"
+			},
+			"family": "caret-*"
+		},
+		{
+			"name": "clear",
+			"pose": {
+				"key": "C"
+			},
+			"family": "clear"
+		},
+		{
+			"name": "clip",
+			"pose": {
+				"key": "C"
+			},
+			"family": "clip-*"
+		},
+		{
+			"name": "clip-path",
+			"pose": {
+				"key": "CP"
+			},
+			"family": "clip-*"
+		},
+		{
+			"name": "clip-rule",
+			"pose": {
+				"key": "CR"
+			},
+			"family": "clip-*"
+		},
+		{
+			"name": "color",
+			"pose": {
+				"key": "C"
+			},
+			"family": "color-*"
+		},
+		{
+			"name": "color-interpolation",
+			"pose": {
+				"key": "CI"
+			},
+			"family": "color-*"
+		},
+		{
+			"name": "color-interpolation-filters",
+			"pose": {
+				"key": "CIF"
+			},
+			"family": "color-*"
+		},
+		{
+			"name": "color-scheme",
+			"pose": {
+				"key": "CS"
+			},
+			"family": "color-*"
+		},
+		{
+			"name": "column-count",
+			"pose": {
+				"key": "CC"
+			},
+			"family": "column-*"
+		},
+		{
+			"name": "column-fill",
+			"pose": {
+				"key": "CF"
+			},
+			"family": "column-*"
+		},
+		{
+			"name": "column-gap",
+			"pose": {
+				"key": "CG"
+			},
+			"family": "column-*"
+		},
+		{
+			"name": "column-height",
+			"pose": {
+				"key": "CH"
+			},
+			"family": "column-*"
+		},
+		{
+			"name": "column-rule",
+			"pose": {
+				"key": "CR"
+			},
+			"family": "column-*"
+		},
+		{
+			"name": "column-rule-color",
+			"pose": {
+				"key": "CRC"
+			},
+			"family": "column-*"
+		},
+		{
+			"name": "column-rule-style",
+			"pose": {
+				"key": "CRS"
+			},
+			"family": "column-*"
+		},
+		{
+			"name": "column-rule-width",
+			"pose": {
+				"key": "CRW"
+			},
+			"family": "column-*"
+		},
+		{
+			"name": "column-span",
+			"pose": {
+				"key": "CS"
+			},
+			"family": "column-*"
+		},
+		{
+			"name": "column-width",
+			"pose": {
+				"key": "CW"
+			},
+			"family": "column-*"
+		},
+		{
+			"name": "column-wrap",
+			"pose": {
+				"key": "CW"
+			},
+			"family": "column-*"
+		},
+		{
+			"name": "columns",
+			"pose": {
+				"key": "C"
+			},
+			"family": "columns"
+		},
+		{
+			"name": "contain",
+			"pose": {
+				"key": "C"
+			},
+			"family": "contain-*"
+		},
+		{
+			"name": "contain-intrinsic-block-size",
+			"pose": {
+				"key": "CIBS"
+			},
+			"family": "contain-*"
+		},
+		{
+			"name": "contain-intrinsic-height",
+			"pose": {
+				"key": "CIH"
+			},
+			"family": "contain-*"
+		},
+		{
+			"name": "contain-intrinsic-inline-size",
+			"pose": {
+				"key": "CIIS"
+			},
+			"family": "contain-*"
+		},
+		{
+			"name": "contain-intrinsic-size",
+			"pose": {
+				"key": "CIS"
+			},
+			"family": "contain-*"
+		},
+		{
+			"name": "contain-intrinsic-width",
+			"pose": {
+				"key": "CIW"
+			},
+			"family": "contain-*"
+		},
+		{
+			"name": "container",
+			"pose": {
+				"key": "C"
+			},
+			"family": "container-*"
+		},
+		{
+			"name": "container-name",
+			"pose": {
+				"key": "CN"
+			},
+			"family": "container-*"
+		},
+		{
+			"name": "container-type",
+			"pose": {
+				"key": "CT"
+			},
+			"family": "container-*"
+		},
+		{
+			"name": "content",
+			"pose": {
+				"key": "C"
+			},
+			"family": "content"
+		},
+		{
+			"name": "content-visibility",
+			"pose": {
+				"key": "CV"
+			},
+			"family": "content-visibility"
+		},
+		{
+			"name": "counter-increment",
+			"pose": {
+				"key": "CI"
+			},
+			"family": "counter-*"
+		},
+		{
+			"name": "counter-reset",
+			"pose": {
+				"key": "CR"
+			},
+			"family": "counter-*"
+		},
+		{
+			"name": "counter-set",
+			"pose": {
+				"key": "CS"
+			},
+			"family": "counter-*"
+		},
+		{
+			"name": "cursor",
+			"pose": {
+				"key": "C"
+			},
+			"family": "cursor"
+		},
+		{
+			"name": "cx",
+			"pose": {
+				"key": "C"
+			},
+			"family": "cx"
+		},
+		{
+			"name": "cy",
+			"pose": {
+				"key": "C"
+			},
+			"family": "cy"
+		},
+		{
+			"name": "d",
+			"pose": {
+				"key": "D"
+			},
+			"family": "d"
+		},
+		{
+			"name": "direction",
+			"pose": {
+				"key": "D"
+			},
+			"family": "direction"
+		},
+		{
+			"name": "display",
+			"pose": {
+				"key": "D"
+			},
+			"family": "display"
+		},
+		{
+			"name": "dominant-baseline",
+			"pose": {
+				"key": "DB"
+			},
+			"family": "dominant-baseline"
+		},
+		{
+			"name": "dynamic-range-limit",
+			"pose": {
+				"key": "DRL"
+			},
+			"family": "dynamic-range-limit"
+		},
+		{
+			"name": "empty-cells",
+			"pose": {
+				"key": "EC"
+			},
+			"family": "empty-cells"
+		},
+		{
+			"name": "field-sizing",
+			"pose": {
+				"key": "FS"
+			},
+			"family": "field-sizing"
+		},
+		{
+			"name": "fill",
+			"pose": {
+				"key": "F"
+			},
+			"family": "fill-*"
+		},
+		{
+			"name": "fill-opacity",
+			"pose": {
+				"key": "FO"
+			},
+			"family": "fill-*"
+		},
+		{
+			"name": "fill-rule",
+			"pose": {
+				"key": "FR"
+			},
+			"family": "fill-*"
+		},
+		{
+			"name": "filter",
+			"pose": {
+				"key": "F"
+			},
+			"family": "filter"
+		},
+		{
+			"name": "flex",
+			"pose": {
+				"key": "F"
+			},
+			"family": "flex-*"
+		},
+		{
+			"name": "flex-basis",
+			"pose": {
+				"key": "FB"
+			},
+			"family": "flex-*"
+		},
+		{
+			"name": "flex-direction",
+			"pose": {
+				"key": "FD"
+			},
+			"family": "flex-*"
+		},
+		{
+			"name": "flex-flow",
+			"pose": {
+				"key": "FF"
+			},
+			"family": "flex-*"
+		},
+		{
+			"name": "flex-grow",
+			"pose": {
+				"key": "FG"
+			},
+			"family": "flex-*"
+		},
+		{
+			"name": "flex-shrink",
+			"pose": {
+				"key": "FS"
+			},
+			"family": "flex-*"
+		},
+		{
+			"name": "flex-wrap",
+			"pose": {
+				"key": "FW"
+			},
+			"family": "flex-*"
+		},
+		{
+			"name": "float",
+			"pose": {
+				"key": "F"
+			},
+			"family": "float"
+		},
+		{
+			"name": "flood-color",
+			"pose": {
+				"key": "FC"
+			},
+			"family": "flood-color"
+		},
+		{
+			"name": "flood-opacity",
+			"pose": {
+				"key": "FO"
+			},
+			"family": "flood-opacity"
+		},
+		{
+			"name": "font",
+			"pose": {
+				"key": "F"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-family",
+			"pose": {
+				"key": "FF"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-feature-settings",
+			"pose": {
+				"key": "FFS"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-kerning",
+			"pose": {
+				"key": "FK"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-language-override",
+			"pose": {
+				"key": "FLO"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-optical-sizing",
+			"pose": {
+				"key": "FOS"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-palette",
+			"pose": {
+				"key": "FP"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-size",
+			"pose": {
+				"key": "FS"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-size-adjust",
+			"pose": {
+				"key": "FSA"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-smooth",
+			"pose": {
+				"key": "FS"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-stretch",
+			"pose": {
+				"key": "FS"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-style",
+			"pose": {
+				"key": "FS"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-synthesis",
+			"pose": {
+				"key": "FS"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-synthesis-position",
+			"pose": {
+				"key": "FSP"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-synthesis-small-caps",
+			"pose": {
+				"key": "FSSC"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-synthesis-style",
+			"pose": {
+				"key": "FSS"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-synthesis-weight",
+			"pose": {
+				"key": "FSW"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-variant",
+			"pose": {
+				"key": "FV"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-variant-alternates",
+			"pose": {
+				"key": "FVA"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-variant-caps",
+			"pose": {
+				"key": "FVC"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-variant-east-asian",
+			"pose": {
+				"key": "FVEA"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-variant-emoji",
+			"pose": {
+				"key": "FVE"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-variant-ligatures",
+			"pose": {
+				"key": "FVL"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-variant-numeric",
+			"pose": {
+				"key": "FVN"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-variant-position",
+			"pose": {
+				"key": "FVP"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-variation-settings",
+			"pose": {
+				"key": "FVS"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-weight",
+			"pose": {
+				"key": "FW"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "font-width",
+			"pose": {
+				"key": "FW"
+			},
+			"family": "font-*"
+		},
+		{
+			"name": "forced-color-adjust",
+			"pose": {
+				"key": "FCA"
+			},
+			"family": "forced-color-adjust"
+		},
+		{
+			"name": "gap",
+			"pose": {
+				"key": "G"
+			},
+			"family": "gap"
+		},
+		{
+			"name": "grid",
+			"pose": {
+				"key": "G"
+			},
+			"family": "grid-*"
+		},
+		{
+			"name": "grid-area",
+			"pose": {
+				"key": "GA"
+			},
+			"family": "grid-*"
+		},
+		{
+			"name": "grid-auto-columns",
+			"pose": {
+				"key": "GAC"
+			},
+			"family": "grid-*"
+		},
+		{
+			"name": "grid-auto-flow",
+			"pose": {
+				"key": "GAF"
+			},
+			"family": "grid-*"
+		},
+		{
+			"name": "grid-auto-rows",
+			"pose": {
+				"key": "GAR"
+			},
+			"family": "grid-*"
+		},
+		{
+			"name": "grid-column",
+			"pose": {
+				"key": "GC"
+			},
+			"family": "grid-*"
+		},
+		{
+			"name": "grid-column-end",
+			"pose": {
+				"key": "GCE"
+			},
+			"family": "grid-*"
+		},
+		{
+			"name": "grid-column-start",
+			"pose": {
+				"key": "GCS"
+			},
+			"family": "grid-*"
+		},
+		{
+			"name": "grid-row",
+			"pose": {
+				"key": "GR"
+			},
+			"family": "grid-*"
+		},
+		{
+			"name": "grid-row-end",
+			"pose": {
+				"key": "GRE"
+			},
+			"family": "grid-*"
+		},
+		{
+			"name": "grid-row-start",
+			"pose": {
+				"key": "GRS"
+			},
+			"family": "grid-*"
+		},
+		{
+			"name": "grid-template",
+			"pose": {
+				"key": "GT"
+			},
+			"family": "grid-*"
+		},
+		{
+			"name": "grid-template-areas",
+			"pose": {
+				"key": "GTA"
+			},
+			"family": "grid-*"
+		},
+		{
+			"name": "grid-template-columns",
+			"pose": {
+				"key": "GTC"
+			},
+			"family": "grid-*"
+		},
+		{
+			"name": "grid-template-rows",
+			"pose": {
+				"key": "GTR"
+			},
+			"family": "grid-*"
+		},
+		{
+			"name": "hanging-punctuation",
+			"pose": {
+				"key": "HP"
+			},
+			"family": "hanging-punctuation"
+		},
+		{
+			"name": "height",
+			"pose": {
+				"key": "H"
+			},
+			"family": "height"
+		},
+		{
+			"name": "hyphenate-character",
+			"pose": {
+				"key": "HC"
+			},
+			"family": "hyphenate-character"
+		},
+		{
+			"name": "hyphenate-limit-chars",
+			"pose": {
+				"key": "HLC"
+			},
+			"family": "hyphenate-limit-chars"
+		},
+		{
+			"name": "hyphens",
+			"pose": {
+				"key": "H"
+			},
+			"family": "hyphens"
+		},
+		{
+			"name": "image-orientation",
+			"pose": {
+				"key": "IO"
+			},
+			"family": "image-*"
+		},
+		{
+			"name": "image-rendering",
+			"pose": {
+				"key": "IR"
+			},
+			"family": "image-*"
+		},
+		{
+			"name": "image-resolution",
+			"pose": {
+				"key": "IR"
+			},
+			"family": "image-*"
+		},
+		{
+			"name": "initial-letter",
+			"pose": {
+				"key": "IL"
+			},
+			"family": "initial-letter"
+		},
+		{
+			"name": "inline-size",
+			"pose": {
+				"key": "IS"
+			},
+			"family": "inline-size"
+		},
+		{
+			"name": "inset",
+			"pose": {
+				"key": "I"
+			},
+			"family": "inset-*"
+		},
+		{
+			"name": "inset-block",
+			"pose": {
+				"key": "I",
+				"qualifier": "block"
+			},
+			"family": "inset-*"
+		},
+		{
+			"name": "inset-block-end",
+			"pose": {
+				"key": "I",
+				"qualifier": "block-end"
+			},
+			"family": "inset-*"
+		},
+		{
+			"name": "inset-block-start",
+			"pose": {
+				"key": "I",
+				"qualifier": "block-start"
+			},
+			"family": "inset-*"
+		},
+		{
+			"name": "inset-inline",
+			"pose": {
+				"key": "I",
+				"qualifier": "inline"
+			},
+			"family": "inset-*"
+		},
+		{
+			"name": "inset-inline-end",
+			"pose": {
+				"key": "I",
+				"qualifier": "inline-end"
+			},
+			"family": "inset-*"
+		},
+		{
+			"name": "inset-inline-start",
+			"pose": {
+				"key": "I",
+				"qualifier": "inline-start"
+			},
+			"family": "inset-*"
+		},
+		{
+			"name": "interactivity",
+			"pose": {
+				"key": "I"
+			},
+			"family": "interactivity"
+		},
+		{
+			"name": "interest-delay",
+			"pose": {
+				"key": "ID"
+			},
+			"family": "interest-*"
+		},
+		{
+			"name": "interest-delay-end",
+			"pose": {
+				"key": "IDE"
+			},
+			"family": "interest-*"
+		},
+		{
+			"name": "interest-delay-start",
+			"pose": {
+				"key": "IDS"
+			},
+			"family": "interest-*"
+		},
+		{
+			"name": "interpolate-size",
+			"pose": {
+				"key": "IS"
+			},
+			"family": "interpolate-size"
+		},
+		{
+			"name": "isolation",
+			"pose": {
+				"key": "I"
+			},
+			"family": "isolation"
+		},
+		{
+			"name": "justify-content",
+			"pose": {
+				"key": "JC"
+			},
+			"family": "justify-*"
+		},
+		{
+			"name": "justify-items",
+			"pose": {
+				"key": "JI"
+			},
+			"family": "justify-*"
+		},
+		{
+			"name": "justify-self",
+			"pose": {
+				"key": "JS"
+			},
+			"family": "justify-*"
+		},
+		{
+			"name": "left",
+			"pose": {
+				"key": "L"
+			},
+			"family": "left"
+		},
+		{
+			"name": "letter-spacing",
+			"pose": {
+				"key": "LS"
+			},
+			"family": "letter-spacing"
+		},
+		{
+			"name": "lighting-color",
+			"pose": {
+				"key": "LC"
+			},
+			"family": "lighting-color"
+		},
+		{
+			"name": "line-break",
+			"pose": {
+				"key": "LB"
+			},
+			"family": "line-*"
+		},
+		{
+			"name": "line-clamp",
+			"pose": {
+				"key": "LC"
+			},
+			"family": "line-*"
+		},
+		{
+			"name": "line-height",
+			"pose": {
+				"key": "LH"
+			},
+			"family": "line-*"
+		},
+		{
+			"name": "line-height-step",
+			"pose": {
+				"key": "LHS"
+			},
+			"family": "line-*"
+		},
+		{
+			"name": "list-style",
+			"pose": {
+				"key": "LS"
+			},
+			"family": "list-*"
+		},
+		{
+			"name": "list-style-image",
+			"pose": {
+				"key": "LSI"
+			},
+			"family": "list-*"
+		},
+		{
+			"name": "list-style-position",
+			"pose": {
+				"key": "LSP"
+			},
+			"family": "list-*"
+		},
+		{
+			"name": "list-style-type",
+			"pose": {
+				"key": "LST"
+			},
+			"family": "list-*"
+		},
+		{
+			"name": "margin",
+			"pose": {
+				"key": "M"
+			},
+			"family": "margin-*"
+		},
+		{
+			"name": "margin-block",
+			"pose": {
+				"key": "M",
+				"qualifier": "block"
+			},
+			"family": "margin-*"
+		},
+		{
+			"name": "margin-block-end",
+			"pose": {
+				"key": "M",
+				"qualifier": "block-end"
+			},
+			"family": "margin-*"
+		},
+		{
+			"name": "margin-block-start",
+			"pose": {
+				"key": "M",
+				"qualifier": "block-start"
+			},
+			"family": "margin-*"
+		},
+		{
+			"name": "margin-bottom",
+			"pose": {
+				"key": "M",
+				"qualifier": "bottom"
+			},
+			"family": "margin-*"
+		},
+		{
+			"name": "margin-inline",
+			"pose": {
+				"key": "M",
+				"qualifier": "inline"
+			},
+			"family": "margin-*"
+		},
+		{
+			"name": "margin-inline-end",
+			"pose": {
+				"key": "M",
+				"qualifier": "inline-end"
+			},
+			"family": "margin-*"
+		},
+		{
+			"name": "margin-inline-start",
+			"pose": {
+				"key": "M",
+				"qualifier": "inline-start"
+			},
+			"family": "margin-*"
+		},
+		{
+			"name": "margin-left",
+			"pose": {
+				"key": "M",
+				"qualifier": "left"
+			},
+			"family": "margin-*"
+		},
+		{
+			"name": "margin-right",
+			"pose": {
+				"key": "M",
+				"qualifier": "right"
+			},
+			"family": "margin-*"
+		},
+		{
+			"name": "margin-top",
+			"pose": {
+				"key": "M",
+				"qualifier": "top"
+			},
+			"family": "margin-*"
+		},
+		{
+			"name": "margin-trim",
+			"pose": {
+				"key": "MT"
+			},
+			"family": "margin-*"
+		},
+		{
+			"name": "marker",
+			"pose": {
+				"key": "M"
+			},
+			"family": "marker-*"
+		},
+		{
+			"name": "marker-end",
+			"pose": {
+				"key": "ME"
+			},
+			"family": "marker-*"
+		},
+		{
+			"name": "marker-mid",
+			"pose": {
+				"key": "MM"
+			},
+			"family": "marker-*"
+		},
+		{
+			"name": "marker-start",
+			"pose": {
+				"key": "MS"
+			},
+			"family": "marker-*"
+		},
+		{
+			"name": "mask",
+			"pose": {
+				"key": "M"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "mask-border",
+			"pose": {
+				"key": "MB"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "mask-border-mode",
+			"pose": {
+				"key": "MBM"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "mask-border-outset",
+			"pose": {
+				"key": "MBO"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "mask-border-repeat",
+			"pose": {
+				"key": "MBR"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "mask-border-slice",
+			"pose": {
+				"key": "MBS"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "mask-border-source",
+			"pose": {
+				"key": "MBS"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "mask-border-width",
+			"pose": {
+				"key": "MBW"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "mask-clip",
+			"pose": {
+				"key": "MC"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "mask-composite",
+			"pose": {
+				"key": "MC"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "mask-image",
+			"pose": {
+				"key": "MI"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "mask-mode",
+			"pose": {
+				"key": "MM"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "mask-origin",
+			"pose": {
+				"key": "MO"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "mask-position",
+			"pose": {
+				"key": "MP"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "mask-repeat",
+			"pose": {
+				"key": "MR"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "mask-size",
+			"pose": {
+				"key": "MS"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "mask-type",
+			"pose": {
+				"key": "MT"
+			},
+			"family": "mask-*"
+		},
+		{
+			"name": "math-depth",
+			"pose": {
+				"key": "MD"
+			},
+			"family": "math-*"
+		},
+		{
+			"name": "math-shift",
+			"pose": {
+				"key": "MS"
+			},
+			"family": "math-*"
+		},
+		{
+			"name": "math-style",
+			"pose": {
+				"key": "MS"
+			},
+			"family": "math-*"
+		},
+		{
+			"name": "max-block-size",
+			"pose": {
+				"key": "MBS"
+			},
+			"family": "max-*"
+		},
+		{
+			"name": "max-height",
+			"pose": {
+				"key": "MH"
+			},
+			"family": "max-*"
+		},
+		{
+			"name": "max-inline-size",
+			"pose": {
+				"key": "MIS"
+			},
+			"family": "max-*"
+		},
+		{
+			"name": "max-width",
+			"pose": {
+				"key": "MW"
+			},
+			"family": "max-*"
+		},
+		{
+			"name": "min-block-size",
+			"pose": {
+				"key": "MBS"
+			},
+			"family": "min-*"
+		},
+		{
+			"name": "min-height",
+			"pose": {
+				"key": "MH"
+			},
+			"family": "min-*"
+		},
+		{
+			"name": "min-inline-size",
+			"pose": {
+				"key": "MIS"
+			},
+			"family": "min-*"
+		},
+		{
+			"name": "min-width",
+			"pose": {
+				"key": "MW"
+			},
+			"family": "min-*"
+		},
+		{
+			"name": "mix-blend-mode",
+			"pose": {
+				"key": "MBM"
+			},
+			"family": "mix-blend-mode"
+		},
+		{
+			"name": "object-fit",
+			"pose": {
+				"key": "OF"
+			},
+			"family": "object-*"
+		},
+		{
+			"name": "object-position",
+			"pose": {
+				"key": "OP"
+			},
+			"family": "object-*"
+		},
+		{
+			"name": "object-view-box",
+			"pose": {
+				"key": "OVB"
+			},
+			"family": "object-*"
+		},
+		{
+			"name": "offset",
+			"pose": {
+				"key": "O"
+			},
+			"family": "offset-*"
+		},
+		{
+			"name": "offset-anchor",
+			"pose": {
+				"key": "OA"
+			},
+			"family": "offset-*"
+		},
+		{
+			"name": "offset-distance",
+			"pose": {
+				"key": "OD"
+			},
+			"family": "offset-*"
+		},
+		{
+			"name": "offset-path",
+			"pose": {
+				"key": "OP"
+			},
+			"family": "offset-*"
+		},
+		{
+			"name": "offset-position",
+			"pose": {
+				"key": "OP"
+			},
+			"family": "offset-*"
+		},
+		{
+			"name": "offset-rotate",
+			"pose": {
+				"key": "OR"
+			},
+			"family": "offset-*"
+		},
+		{
+			"name": "opacity",
+			"pose": {
+				"key": "O"
+			},
+			"family": "opacity"
+		},
+		{
+			"name": "order",
+			"pose": {
+				"key": "O"
+			},
+			"family": "order"
+		},
+		{
+			"name": "orphans",
+			"pose": {
+				"key": "O"
+			},
+			"family": "orphans"
+		},
+		{
+			"name": "outline",
+			"pose": {
+				"key": "O"
+			},
+			"family": "outline-*"
+		},
+		{
+			"name": "outline-color",
+			"pose": {
+				"key": "OC"
+			},
+			"family": "outline-*"
+		},
+		{
+			"name": "outline-offset",
+			"pose": {
+				"key": "OO"
+			},
+			"family": "outline-*"
+		},
+		{
+			"name": "outline-style",
+			"pose": {
+				"key": "OS"
+			},
+			"family": "outline-*"
+		},
+		{
+			"name": "outline-width",
+			"pose": {
+				"key": "OW"
+			},
+			"family": "outline-*"
+		},
+		{
+			"name": "overflow",
+			"pose": {
+				"key": "O"
+			},
+			"family": "overflow-*"
+		},
+		{
+			"name": "overflow-anchor",
+			"pose": {
+				"key": "OA"
+			},
+			"family": "overflow-*"
+		},
+		{
+			"name": "overflow-block",
+			"pose": {
+				"key": "O",
+				"qualifier": "block"
+			},
+			"family": "overflow-*"
+		},
+		{
+			"name": "overflow-clip-margin",
+			"pose": {
+				"key": "OCM"
+			},
+			"family": "overflow-*"
+		},
+		{
+			"name": "overflow-inline",
+			"pose": {
+				"key": "O",
+				"qualifier": "inline"
+			},
+			"family": "overflow-*"
+		},
+		{
+			"name": "overflow-wrap",
+			"pose": {
+				"key": "OW"
+			},
+			"family": "overflow-*"
+		},
+		{
+			"name": "overflow-x",
+			"pose": {
+				"key": "OX"
+			},
+			"family": "overflow-*"
+		},
+		{
+			"name": "overflow-y",
+			"pose": {
+				"key": "OY"
+			},
+			"family": "overflow-*"
+		},
+		{
+			"name": "overlay",
+			"pose": {
+				"key": "O"
+			},
+			"family": "overlay"
+		},
+		{
+			"name": "overscroll-behavior",
+			"pose": {
+				"key": "OB"
+			},
+			"family": "overscroll-*"
+		},
+		{
+			"name": "overscroll-behavior-block",
+			"pose": {
+				"key": "OB",
+				"qualifier": "block"
+			},
+			"family": "overscroll-*"
+		},
+		{
+			"name": "overscroll-behavior-inline",
+			"pose": {
+				"key": "OB",
+				"qualifier": "inline"
+			},
+			"family": "overscroll-*"
+		},
+		{
+			"name": "overscroll-behavior-x",
+			"pose": {
+				"key": "OBX"
+			},
+			"family": "overscroll-*"
+		},
+		{
+			"name": "overscroll-behavior-y",
+			"pose": {
+				"key": "OBY"
+			},
+			"family": "overscroll-*"
+		},
+		{
+			"name": "padding",
+			"pose": {
+				"key": "P"
+			},
+			"family": "padding-*"
+		},
+		{
+			"name": "padding-block",
+			"pose": {
+				"key": "P",
+				"qualifier": "block"
+			},
+			"family": "padding-*"
+		},
+		{
+			"name": "padding-block-end",
+			"pose": {
+				"key": "P",
+				"qualifier": "block-end"
+			},
+			"family": "padding-*"
+		},
+		{
+			"name": "padding-block-start",
+			"pose": {
+				"key": "P",
+				"qualifier": "block-start"
+			},
+			"family": "padding-*"
+		},
+		{
+			"name": "padding-bottom",
+			"pose": {
+				"key": "P",
+				"qualifier": "bottom"
+			},
+			"family": "padding-*"
+		},
+		{
+			"name": "padding-inline",
+			"pose": {
+				"key": "P",
+				"qualifier": "inline"
+			},
+			"family": "padding-*"
+		},
+		{
+			"name": "padding-inline-end",
+			"pose": {
+				"key": "P",
+				"qualifier": "inline-end"
+			},
+			"family": "padding-*"
+		},
+		{
+			"name": "padding-inline-start",
+			"pose": {
+				"key": "P",
+				"qualifier": "inline-start"
+			},
+			"family": "padding-*"
+		},
+		{
+			"name": "padding-left",
+			"pose": {
+				"key": "P",
+				"qualifier": "left"
+			},
+			"family": "padding-*"
+		},
+		{
+			"name": "padding-right",
+			"pose": {
+				"key": "P",
+				"qualifier": "right"
+			},
+			"family": "padding-*"
+		},
+		{
+			"name": "padding-top",
+			"pose": {
+				"key": "P",
+				"qualifier": "top"
+			},
+			"family": "padding-*"
+		},
+		{
+			"name": "page",
+			"pose": {
+				"key": "P"
+			},
+			"family": "page-*"
+		},
+		{
+			"name": "page-break-after",
+			"pose": {
+				"key": "PBA"
+			},
+			"family": "page-*"
+		},
+		{
+			"name": "page-break-before",
+			"pose": {
+				"key": "PBB"
+			},
+			"family": "page-*"
+		},
+		{
+			"name": "page-break-inside",
+			"pose": {
+				"key": "PBI"
+			},
+			"family": "page-*"
+		},
+		{
+			"name": "paint-order",
+			"pose": {
+				"key": "PO"
+			},
+			"family": "paint-order"
+		},
+		{
+			"name": "perspective",
+			"pose": {
+				"key": "P"
+			},
+			"family": "perspective"
+		},
+		{
+			"name": "perspective-origin",
+			"pose": {
+				"key": "PO"
+			},
+			"family": "perspective-origin"
+		},
+		{
+			"name": "place-content",
+			"pose": {
+				"key": "PC"
+			},
+			"family": "place-*"
+		},
+		{
+			"name": "place-items",
+			"pose": {
+				"key": "PI"
+			},
+			"family": "place-*"
+		},
+		{
+			"name": "place-self",
+			"pose": {
+				"key": "PS"
+			},
+			"family": "place-*"
+		},
+		{
+			"name": "pointer-events",
+			"pose": {
+				"key": "PE"
+			},
+			"family": "pointer-events"
+		},
+		{
+			"name": "position",
+			"pose": {
+				"key": "P"
+			},
+			"family": "position-*"
+		},
+		{
+			"name": "position-anchor",
+			"pose": {
+				"key": "PA"
+			},
+			"family": "position-*"
+		},
+		{
+			"name": "position-area",
+			"pose": {
+				"key": "PA"
+			},
+			"family": "position-*"
+		},
+		{
+			"name": "position-try",
+			"pose": {
+				"key": "PT"
+			},
+			"family": "position-*"
+		},
+		{
+			"name": "position-try-fallbacks",
+			"pose": {
+				"key": "PTF"
+			},
+			"family": "position-*"
+		},
+		{
+			"name": "position-try-order",
+			"pose": {
+				"key": "PTO"
+			},
+			"family": "position-*"
+		},
+		{
+			"name": "position-visibility",
+			"pose": {
+				"key": "PV"
+			},
+			"family": "position-*"
+		},
+		{
+			"name": "print-color-adjust",
+			"pose": {
+				"key": "PCA"
+			},
+			"family": "print-color-adjust"
+		},
+		{
+			"name": "quotes",
+			"pose": {
+				"key": "Q"
+			},
+			"family": "quotes"
+		},
+		{
+			"name": "r",
+			"pose": {
+				"key": "R"
+			},
+			"family": "r"
+		},
+		{
+			"name": "reading-flow",
+			"pose": {
+				"key": "RF"
+			},
+			"family": "reading-flow"
+		},
+		{
+			"name": "reading-order",
+			"pose": {
+				"key": "RO"
+			},
+			"family": "reading-order"
+		},
+		{
+			"name": "resize",
+			"pose": {
+				"key": "R"
+			},
+			"family": "resize"
+		},
+		{
+			"name": "right",
+			"pose": {
+				"key": "R"
+			},
+			"family": "right"
+		},
+		{
+			"name": "rotate",
+			"pose": {
+				"key": "R"
+			},
+			"family": "rotate"
+		},
+		{
+			"name": "row-gap",
+			"pose": {
+				"key": "RG"
+			},
+			"family": "row-gap"
+		},
+		{
+			"name": "ruby-align",
+			"pose": {
+				"key": "RA"
+			},
+			"family": "ruby-*"
+		},
+		{
+			"name": "ruby-overhang",
+			"pose": {
+				"key": "RO"
+			},
+			"family": "ruby-*"
+		},
+		{
+			"name": "ruby-position",
+			"pose": {
+				"key": "RP"
+			},
+			"family": "ruby-*"
+		},
+		{
+			"name": "rx",
+			"pose": {
+				"key": "R"
+			},
+			"family": "rx"
+		},
+		{
+			"name": "ry",
+			"pose": {
+				"key": "R"
+			},
+			"family": "ry"
+		},
+		{
+			"name": "scale",
+			"pose": {
+				"key": "S"
+			},
+			"family": "scale"
+		},
+		{
+			"name": "scroll-behavior",
+			"pose": {
+				"key": "SB"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-initial-target",
+			"pose": {
+				"key": "SIT"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-margin",
+			"pose": {
+				"key": "SM"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-margin-block",
+			"pose": {
+				"key": "SM",
+				"qualifier": "block"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-margin-block-end",
+			"pose": {
+				"key": "SM",
+				"qualifier": "block-end"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-margin-block-start",
+			"pose": {
+				"key": "SM",
+				"qualifier": "block-start"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-margin-bottom",
+			"pose": {
+				"key": "SM",
+				"qualifier": "bottom"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-margin-inline",
+			"pose": {
+				"key": "SM",
+				"qualifier": "inline"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-margin-inline-end",
+			"pose": {
+				"key": "SM",
+				"qualifier": "inline-end"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-margin-inline-start",
+			"pose": {
+				"key": "SM",
+				"qualifier": "inline-start"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-margin-left",
+			"pose": {
+				"key": "SM",
+				"qualifier": "left"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-margin-right",
+			"pose": {
+				"key": "SM",
+				"qualifier": "right"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-margin-top",
+			"pose": {
+				"key": "SM",
+				"qualifier": "top"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-marker-group",
+			"pose": {
+				"key": "SMG"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-padding",
+			"pose": {
+				"key": "SP"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-padding-block",
+			"pose": {
+				"key": "SP",
+				"qualifier": "block"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-padding-block-end",
+			"pose": {
+				"key": "SP",
+				"qualifier": "block-end"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-padding-block-start",
+			"pose": {
+				"key": "SP",
+				"qualifier": "block-start"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-padding-bottom",
+			"pose": {
+				"key": "SP",
+				"qualifier": "bottom"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-padding-inline",
+			"pose": {
+				"key": "SP",
+				"qualifier": "inline"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-padding-inline-end",
+			"pose": {
+				"key": "SP",
+				"qualifier": "inline-end"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-padding-inline-start",
+			"pose": {
+				"key": "SP",
+				"qualifier": "inline-start"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-padding-left",
+			"pose": {
+				"key": "SP",
+				"qualifier": "left"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-padding-right",
+			"pose": {
+				"key": "SP",
+				"qualifier": "right"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-padding-top",
+			"pose": {
+				"key": "SP",
+				"qualifier": "top"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-snap-align",
+			"pose": {
+				"key": "SSA"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-snap-stop",
+			"pose": {
+				"key": "SSS"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-snap-type",
+			"pose": {
+				"key": "SST"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-target-group",
+			"pose": {
+				"key": "STG"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-timeline",
+			"pose": {
+				"key": "ST"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-timeline-axis",
+			"pose": {
+				"key": "STA"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scroll-timeline-name",
+			"pose": {
+				"key": "STN"
+			},
+			"family": "scroll-*"
+		},
+		{
+			"name": "scrollbar-color",
+			"pose": {
+				"key": "SC"
+			},
+			"family": "scrollbar-*"
+		},
+		{
+			"name": "scrollbar-gutter",
+			"pose": {
+				"key": "SG"
+			},
+			"family": "scrollbar-*"
+		},
+		{
+			"name": "scrollbar-width",
+			"pose": {
+				"key": "SW"
+			},
+			"family": "scrollbar-*"
+		},
+		{
+			"name": "shape-image-threshold",
+			"pose": {
+				"key": "SIT"
+			},
+			"family": "shape-*"
+		},
+		{
+			"name": "shape-margin",
+			"pose": {
+				"key": "SM"
+			},
+			"family": "shape-*"
+		},
+		{
+			"name": "shape-outside",
+			"pose": {
+				"key": "SO"
+			},
+			"family": "shape-*"
+		},
+		{
+			"name": "shape-rendering",
+			"pose": {
+				"key": "SR"
+			},
+			"family": "shape-*"
+		},
+		{
+			"name": "speak-as",
+			"pose": {
+				"key": "SA"
+			},
+			"family": "speak-as"
+		},
+		{
+			"name": "stop-color",
+			"pose": {
+				"key": "SC"
+			},
+			"family": "stop-color"
+		},
+		{
+			"name": "stop-opacity",
+			"pose": {
+				"key": "SO"
+			},
+			"family": "stop-opacity"
+		},
+		{
+			"name": "stroke",
+			"pose": {
+				"key": "S"
+			},
+			"family": "stroke-*"
+		},
+		{
+			"name": "stroke-dasharray",
+			"pose": {
+				"key": "SD"
+			},
+			"family": "stroke-*"
+		},
+		{
+			"name": "stroke-dashoffset",
+			"pose": {
+				"key": "SD"
+			},
+			"family": "stroke-*"
+		},
+		{
+			"name": "stroke-linecap",
+			"pose": {
+				"key": "SL"
+			},
+			"family": "stroke-*"
+		},
+		{
+			"name": "stroke-linejoin",
+			"pose": {
+				"key": "SL"
+			},
+			"family": "stroke-*"
+		},
+		{
+			"name": "stroke-miterlimit",
+			"pose": {
+				"key": "SM"
+			},
+			"family": "stroke-*"
+		},
+		{
+			"name": "stroke-opacity",
+			"pose": {
+				"key": "SO"
+			},
+			"family": "stroke-*"
+		},
+		{
+			"name": "stroke-width",
+			"pose": {
+				"key": "SW"
+			},
+			"family": "stroke-*"
+		},
+		{
+			"name": "tab-size",
+			"pose": {
+				"key": "TS"
+			},
+			"family": "tab-size"
+		},
+		{
+			"name": "table-layout",
+			"pose": {
+				"key": "TL"
+			},
+			"family": "table-layout"
+		},
+		{
+			"name": "text-align",
+			"pose": {
+				"key": "TA"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-align-last",
+			"pose": {
+				"key": "TAL"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-anchor",
+			"pose": {
+				"key": "TA"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-autospace",
+			"pose": {
+				"key": "TA"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-box",
+			"pose": {
+				"key": "TB"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-box-edge",
+			"pose": {
+				"key": "TBE"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-box-trim",
+			"pose": {
+				"key": "TBT"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-combine-upright",
+			"pose": {
+				"key": "TCU"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-decoration",
+			"pose": {
+				"key": "TD"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-decoration-color",
+			"pose": {
+				"key": "TDC"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-decoration-inset",
+			"pose": {
+				"key": "TDI"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-decoration-line",
+			"pose": {
+				"key": "TDL"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-decoration-skip",
+			"pose": {
+				"key": "TDS"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-decoration-skip-ink",
+			"pose": {
+				"key": "TDSI"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-decoration-style",
+			"pose": {
+				"key": "TDS"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-decoration-thickness",
+			"pose": {
+				"key": "TDT"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-emphasis",
+			"pose": {
+				"key": "TE"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-emphasis-color",
+			"pose": {
+				"key": "TEC"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-emphasis-position",
+			"pose": {
+				"key": "TEP"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-emphasis-style",
+			"pose": {
+				"key": "TES"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-indent",
+			"pose": {
+				"key": "TI"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-justify",
+			"pose": {
+				"key": "TJ"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-orientation",
+			"pose": {
+				"key": "TO"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-overflow",
+			"pose": {
+				"key": "TO"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-rendering",
+			"pose": {
+				"key": "TR"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-shadow",
+			"pose": {
+				"key": "TS"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-size-adjust",
+			"pose": {
+				"key": "TSA"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-spacing-trim",
+			"pose": {
+				"key": "TST"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-transform",
+			"pose": {
+				"key": "TT"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-underline-offset",
+			"pose": {
+				"key": "TUO"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-underline-position",
+			"pose": {
+				"key": "TUP"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-wrap",
+			"pose": {
+				"key": "TW"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-wrap-mode",
+			"pose": {
+				"key": "TWM"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "text-wrap-style",
+			"pose": {
+				"key": "TWS"
+			},
+			"family": "text-*"
+		},
+		{
+			"name": "timeline-scope",
+			"pose": {
+				"key": "TS"
+			},
+			"family": "timeline-scope"
+		},
+		{
+			"name": "top",
+			"pose": {
+				"key": "T"
+			},
+			"family": "top"
+		},
+		{
+			"name": "touch-action",
+			"pose": {
+				"key": "TA"
+			},
+			"family": "touch-action"
+		},
+		{
+			"name": "transform",
+			"pose": {
+				"key": "T"
+			},
+			"family": "transform-*"
+		},
+		{
+			"name": "transform-box",
+			"pose": {
+				"key": "TB"
+			},
+			"family": "transform-*"
+		},
+		{
+			"name": "transform-origin",
+			"pose": {
+				"key": "TO"
+			},
+			"family": "transform-*"
+		},
+		{
+			"name": "transform-style",
+			"pose": {
+				"key": "TS"
+			},
+			"family": "transform-*"
+		},
+		{
+			"name": "transition",
+			"pose": {
+				"key": "T"
+			},
+			"family": "transition-*"
+		},
+		{
+			"name": "transition-behavior",
+			"pose": {
+				"key": "TB"
+			},
+			"family": "transition-*"
+		},
+		{
+			"name": "transition-delay",
+			"pose": {
+				"key": "TD"
+			},
+			"family": "transition-*"
+		},
+		{
+			"name": "transition-duration",
+			"pose": {
+				"key": "TD"
+			},
+			"family": "transition-*"
+		},
+		{
+			"name": "transition-property",
+			"pose": {
+				"key": "TP"
+			},
+			"family": "transition-*"
+		},
+		{
+			"name": "transition-timing-function",
+			"pose": {
+				"key": "TTF"
+			},
+			"family": "transition-*"
+		},
+		{
+			"name": "translate",
+			"pose": {
+				"key": "T"
+			},
+			"family": "translate"
+		},
+		{
+			"name": "unicode-bidi",
+			"pose": {
+				"key": "UB"
+			},
+			"family": "unicode-bidi"
+		},
+		{
+			"name": "user-modify",
+			"pose": {
+				"key": "UM"
+			},
+			"family": "user-modify"
+		},
+		{
+			"name": "user-select",
+			"pose": {
+				"key": "US"
+			},
+			"family": "user-select"
+		},
+		{
+			"name": "vector-effect",
+			"pose": {
+				"key": "VE"
+			},
+			"family": "vector-effect"
+		},
+		{
+			"name": "vertical-align",
+			"pose": {
+				"key": "VA"
+			},
+			"family": "vertical-align"
+		},
+		{
+			"name": "view-timeline",
+			"pose": {
+				"key": "VT"
+			},
+			"family": "view-*"
+		},
+		{
+			"name": "view-timeline-axis",
+			"pose": {
+				"key": "VTA"
+			},
+			"family": "view-*"
+		},
+		{
+			"name": "view-timeline-inset",
+			"pose": {
+				"key": "VTI"
+			},
+			"family": "view-*"
+		},
+		{
+			"name": "view-timeline-name",
+			"pose": {
+				"key": "VTN"
+			},
+			"family": "view-*"
+		},
+		{
+			"name": "view-transition-class",
+			"pose": {
+				"key": "VTC"
+			},
+			"family": "view-*"
+		},
+		{
+			"name": "view-transition-name",
+			"pose": {
+				"key": "VTN"
+			},
+			"family": "view-*"
+		},
+		{
+			"name": "visibility",
+			"pose": {
+				"key": "V"
+			},
+			"family": "visibility"
+		},
+		{
+			"name": "white-space",
+			"pose": {
+				"key": "WS"
+			},
+			"family": "white-space"
+		},
+		{
+			"name": "white-space-collapse",
+			"pose": {
+				"key": "WSC"
+			},
+			"family": "white-space-collapse"
+		},
+		{
+			"name": "widows",
+			"pose": {
+				"key": "W"
+			},
+			"family": "widows"
+		},
+		{
+			"name": "width",
+			"pose": {
+				"key": "W"
+			},
+			"family": "width"
+		},
+		{
+			"name": "will-change",
+			"pose": {
+				"key": "WC"
+			},
+			"family": "will-change"
+		},
+		{
+			"name": "word-break",
+			"pose": {
+				"key": "WB"
+			},
+			"family": "word-break"
+		},
+		{
+			"name": "word-spacing",
+			"pose": {
+				"key": "WS"
+			},
+			"family": "word-spacing"
+		},
+		{
+			"name": "writing-mode",
+			"pose": {
+				"key": "WM"
+			},
+			"family": "writing-mode"
+		},
+		{
+			"name": "x",
+			"pose": {
+				"key": "X"
+			},
+			"family": "x"
+		},
+		{
+			"name": "y",
+			"pose": {
+				"key": "Y"
+			},
+			"family": "y"
+		},
+		{
+			"name": "z-index",
+			"pose": {
+				"key": "ZI"
+			},
+			"family": "z-index"
+		},
+		{
+			"name": "zoom",
+			"pose": {
+				"key": "Z"
+			},
+			"family": "zoom"
+		}
+	]
+}

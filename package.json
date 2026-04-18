@@ -1,0 +1,46 @@
+{
+	"name": "@guideblade/snippify-wc",
+	"version": "0.1.0",
+	"description": "Web component implementation of the Snippify CSS visual language",
+	"license": "MIT",
+	"type": "module",
+	"main": "./dist/index.js",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js",
+			"default": "./dist/index.js"
+		}
+	},
+	"files": ["dist", "README.md", "LICENSE"],
+	"keywords": [
+		"css",
+		"snippify",
+		"snippify-css",
+		"css-properties",
+		"web-components",
+		"custom-elements",
+		"design-system",
+		"ui",
+		"css-utilities",
+		"design-tokens"
+	],
+	"author": "Nikolay Kulikov <nick@guideblade.ru>",
+	"publishConfig": {
+		"access": "public"
+	},
+	"scripts": {
+		"clean": "node ./scripts/clean.mjs",
+		"build": "npm run clean && tsc -p tsconfig.json && node ./scripts/postbuild.mjs",
+		"prepublishOnly": "npm run build",
+		"typecheck": "tsc --noEmit",
+		"format": "prettier --write .",
+		"format:check": "prettier --check ."
+	},
+	"devDependencies": {
+		"prettier": "^3.8.3",
+		"typescript": "^6.0.3"
+	}
+}
